@@ -1,0 +1,616 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family: 'Gabarito',sans-serif;
+}
+
+.navbar{
+    display:flex;
+    gap:50px;
+    justify-content: space-between;
+    font-size: 20px;
+
+}
+
+.navbar_s1 img{
+    height:60px;
+    width:120px;
+    margin-left: 120px;
+    gap:10px;
+}
+
+.navbar_s2 {
+    display:flex;
+    margin-top: 20px;
+    gap:10px;
+}
+
+.navbar_s3 {
+display: flex;
+gap:10px;
+margin-right: 100px;
+
+}
+
+.navbar_s3 img{
+    width:40px;
+    height:40px;
+    margin-top: 10px;
+
+}
+
+.navbar_s3 button{
+    width:50px;
+    height:40px;
+    margin-top: 10px;
+    background-color: black;
+    color:white;
+    border-radius: 50px;
+}
+
+.navbar_s3 p{
+    margin-top: 20px;
+}
+
+.navbar_s4 {
+    display: none;
+}
+
+.heading{
+    text-align: center;
+    padding:60px;
+    font-size: 40px;
+}
+
+.categories{
+    display:flex;
+    gap:60px;
+    padding:60px;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.categories img{
+    height:30px;
+    width:30px;
+    display:flex;
+
+}
+
+.search-container{
+    border-radius: 100px;
+    display:flex;
+    gap:30px;
+    padding:10px;
+    justify-content: center;
+    background-color:lightgray;
+    justify-content:space-between;
+    margin-left: 500px;
+    width:600px;
+    
+}
+.search-container img {
+    width:20px;
+}
+
+
+
+.search-container input{
+ border-radius: 50px;
+ margin-right: 100px;
+}
+    
+
+
+.search-container p{
+    background-color: green;
+    font-size: 28px;
+    border-radius:50px;
+}  
+.profile{
+    padding:20px;
+    position:relative;
+}
+    
+.box{
+    height:400px;
+    width:1000px;
+    background-color: lightgreen;
+    margin-left: 200px;
+    margin-bottom: 10px;
+    
+}
+
+.box p{
+    margin-bottom: 10px;
+}
+
+
+.profile img{
+    height:350px;
+    margin-top: 20px;
+    margin-left: 20px;
+    width:380px;
+
+}
+
+.trip_offer{
+    top:10%;
+    position:absolute;
+    left:42%;
+    margin-top: 40px;
+}
+
+.trip_offer h2{
+    font-size:28px;
+}
+
+.trip_offer p{
+    font-size:28px;
+}
+    
+
+
+.profile button{
+    justify-content: center;
+    background-color: black;
+    text-align: center;
+    justify-content: space-between;
+    margin-left:100px;
+    border-radius: 60px;
+    color:white;
+    cursor:pointer;
+}
+
+.lightheading{
+    margin-left: 70px;
+    padding:30px;
+}
+.lightheading h3{
+    font-size:20px;
+
+}
+
+.lightheading p{
+    font-size:16px;
+}
+
+.container{
+    display:flex;
+    gap:30px;
+    margin-left: 100px;
+    margin-top: 30px;
+    cursor:pointer;
+
+}
+
+.container img{
+    width: 300px;
+    position:relative;
+    
+}
+
+.arrow img{
+    width:25px;
+    height:25px;
+    margin-top:100px;
+    margin-right:10px;
+}
+
+.smallheading
+{
+    margin-left: 70px;
+    gap:30px;
+    margin-top: 20px;
+    gap:5px;
+}
+
+
+
+
+
+.smallheading h3{
+    font-size:24px;
+    margin-bottom: 3px;
+}
+
+.container_1{
+    display: flex;
+    gap:10px;
+    padding:40px;
+    cursor:pointer;
+}
+
+.container_1  img{
+    width:300px;
+    height:300px;
+    padding:20px;
+    position:relative;
+}
+
+.heart img{
+    width:20px;
+    display:flex;
+    height:20px;
+    top:10%;
+}
+
+.arrow1 img{
+    width:25px;
+    height:25px;
+    margin-top:80px;
+    margin-right:100px;
+}
+
+.experience {
+    margin-left:40px;
+}
+.experience h2{
+    padding:10px;
+}
+
+.experience p{
+    padding:10px;
+}
+
+
+.container_2{
+    display:flex;
+    gap:10px;
+    padding:60px;
+    cursor:pointer;
+}
+
+.container_2 img{
+    width:300px;
+    display:flex;
+    height:300px;
+    top:10%;
+}
+
+.arrow2 img{
+    width:25px;
+    height:25px;
+    margin-top:80px;
+    margin-right:100px;
+}
+
+.enjoy img{
+    height:500px;
+    width:1200px;
+    padding:60px;
+    margin-left:60px;
+}
+.container_3 {
+    display:flex;
+    gap:20px;
+    padding:60px;
+    cursor:pointer;
+    margin-left: 50px;
+
+}
+
+.container_3 img{
+    width:500px;
+    display:flex;
+    height:300px;
+    top:10%;
+}
+
+.container_3 p{
+    font-size:20px;
+    text-align:center;
+    margin-top:20px;
+
+}
+
+.arrow3 img{
+    width:25px;
+    height:25px;
+    margin-top:80px;
+    margin-right:100px;
+}
+
+
+.footer{
+    background-color: lightgrey ;
+    color:white;
+    width:100%;
+    
+}
+
+.footer-container{
+    margin:auto;
+    margin-left:100px;
+
+}
+
+.footer-links{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.column{
+    flex: 1 1 1 1 200px;
+    margin:10px;
+    color:black;
+
+}
+
+.column ul{
+    list-style: none;
+}
+
+.column ul li a{
+   color:black;
+}
+
+.logo{
+    display:flex;
+    color:black;
+    margin-bottom: 4px;
+};
+.logo img{
+    height:30px;
+    width:40px;
+    margin-bottom: 5px;
+}
+
+.row {
+    margin-left: 200px;
+    margin-bottom: 100px;
+    display:flex;
+    gap:30px;
+    
+    
+}
+
+.row a{
+    color:green;
+    margin-bottom: 10px;
+}
+
+.row input{
+    border-radius: 20px;
+    text-align: center;
+}
+
+.last {
+  display: flex;
+  gap:2px;
+  margin-top:10px;
+}
+
+
+    last p{
+        gap:2px;
+    }
+
+.last img{
+    width:25px;
+    height:25px;
+    margin-right: 60px;
+    cursor:pointer;
+}
+
+
+.final {
+    margin-top: 25px;
+    gap:10px;
+    padding-bottom: 50px;
+}
+
+.final a{
+    color:green;
+    margin-bottom:100px;
+    padding-bottom: 50px;
+}
+
+/*media queries*/
+
+@media screen and (max-width:600px) {
+  body{
+    font-size: 10px;
+
+  }
+}
+
+@media screen and (max-width:600px) {
+    .container_1{
+        flex-basis:60%;
+    }
+
+    .navbar{
+        
+        font-size: 12px;
+        margin-left: 20px;
+        gap:30px;
+    
+    }
+    .navbar_s4{
+        display:block;
+    }
+
+    .categories{
+        margin-left:60px;
+    }
+
+    .search-container {
+        margin-left: 60px;
+        border-radius: 20px;
+        padding-left: 20px;
+        width:80%;
+        
+    }
+    .box{
+        height:500px;
+        width:100%;
+        margin-left: 50px;
+
+    }
+
+    .box img{
+        height:70%;
+        width:40%;
+    
+    }
+
+    .trip_offer h2{
+        font-size: 30px;
+        padding-left: 80px;
+        
+
+
+    }
+
+    .trip_offer p{
+        font-size: 13px;
+        padding-top: 160px;
+        
+        padding-left: 120px;
+     
+    }
+
+    .trip_offer button{
+        padding-left: 60px;
+        padding-right: 60px;
+    }
+    
+    .container img{
+        width:225px;
+        height:250px;
+    }
+
+    .container p{
+        text-align: center;
+        font-size:12px;
+    }
+
+    .arrow img{
+        width:80px;
+        margin-top: 10px;
+    }
+
+   
+    .smallheading h3{
+        margin-left: 10px;
+        
+
+
+    }
+
+    .smallheading p{
+        margin-left: 30px;
+        margin-top: 20px;
+    
+    }
+
+
+    .container_1  img{
+    width:300px;
+    height:225px;
+    padding-left: 20px;
+    }
+
+    .container_1 p{
+        text-align: center;
+        font-size: 10px;
+    }
+.arrow1 img{
+        width:80px;
+        margin-top: 10px;
+}
+
+.container_2  img{
+    width:225px;
+    height:225px;
+    }
+
+    .arrow2 img{
+        width:80px;
+        margin-top: 10px;
+    }
+
+    .enjoy img{
+        width:400px;
+        height:400px;
+        margin-right: 10px;
+    }
+
+    .inspiration h2{
+        margin-left: 100px;
+    }
+
+    .container_3 img{
+        width:225px;
+        height:300px;
+    }
+
+    .experience{
+        margin-left: 50px;
+        font-size: 15px;
+    }
+
+    .container_3 p{
+        font-size: 13px;
+    }
+    .arrow3 img{
+        width:80px;
+        margin-top: 10px;
+    }
+
+    .footer-container{
+        margin-left:10px;
+    }
+
+    .row{
+        margin-left: 10px;
+        display:block;
+        
+    }
+.row a{
+    gap:10px;
+    
+}
+    .row input{
+        display:flexbox;
+        margin-left:10px;
+        border-radius: 5px;
+        flex-direction: column-reverse;
+        margin-top:50px;
+        
+    }
+    .last{
+        display:block;
+    }
+    .last p{
+        margin-top: 30px;
+        margin-left:20px ;
+        font-size: 13px;
+
+
+    }
+
+    .last img{
+        margin-left: 40px;
+        margin-top:20px ;
+    }
+
+    .footer {
+        width:100%;
+        margin-left: 60px;
+    }
+
+    .final p{
+        font-size: 12px;
+        margin-left: 10px;
+    }
+
+    .final a{
+        margin-left: 20px;
+    }
+}
